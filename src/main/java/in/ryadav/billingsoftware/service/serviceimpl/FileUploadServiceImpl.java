@@ -1,6 +1,6 @@
 package in.ryadav.billingsoftware.service.serviceimpl;
 
-import in.ryadav.billingsoftware.service.fileUploadService;
+import in.ryadav.billingsoftware.service.FileUploadService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
@@ -18,7 +18,7 @@ import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
-public class fileUploadServiceImpl implements fileUploadService {
+public class FileUploadServiceImpl implements FileUploadService {
 
     @Value("${aws.bucketName}")
     private String bucketName;

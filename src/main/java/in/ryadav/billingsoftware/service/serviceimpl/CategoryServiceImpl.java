@@ -5,7 +5,7 @@ import in.ryadav.billingsoftware.io.CategoryRequest;
 import in.ryadav.billingsoftware.io.CategoryResponse;
 import in.ryadav.billingsoftware.repository.CategoryRepo;
 import in.ryadav.billingsoftware.service.CategoryService;
-import in.ryadav.billingsoftware.service.fileUploadService;
+import in.ryadav.billingsoftware.service.FileUploadService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
@@ -18,7 +18,7 @@ import java.util.stream.Collectors;
 @RequiredArgsConstructor
 public class CategoryServiceImpl implements CategoryService {
     private final CategoryRepo categoryRepository;
-    private final fileUploadService fileUploadService;
+    private final FileUploadService fileUploadService;
     public CategoryResponse add(CategoryRequest request, MultipartFile file){
        String imgUrl=fileUploadService.uploadFile(file);
        CategoryEntity newCategory = convertToEntity(request);
